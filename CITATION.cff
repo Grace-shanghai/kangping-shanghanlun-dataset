@@ -1,8 +1,8 @@
 cff-version: 1.2.0
 message: "若使用本数据，请按下列格式引用"
-title: "康平本《伤寒论》字符锚点数据包"
-version: "1.0"
-date-released: 2026-11-16
+title: "康平本《伤寒论》版面复原数据集"
+version: "1.1"
+date-released: 2026-11-26
 license: CC-BY-4.0
 doi: "10.57760/sciencedb.0180v"
 identifiers:
@@ -11,9 +11,17 @@ identifiers:
   - type: other
     value: 31253.11.sciencedb.0180v
 type: dataset
-abstract: "《古本康平伤寒论》124 页、874 单元的逐列录入，含页-列位置、起笔差与语流字段。"
+authors:
+  - family-names: Ju
+    given-names: Zheng
+    name: 居峥
+abstract: >-
+  《古本康平伤寒论》124 页、874 单元的逐列录入；每条含页、列、层位、原文、语流与注归属，
+  可回到影印页-列位置。附九张研究表与校验器。
 keywords:
   - 伤寒论
   - 康平本
   - 古籍数字化
-  - 文本结构
+  - 层位标注
+  - 字符锚点
+repository-code: "https://github.com/Grace-shanghai/kangping-shanghanlun-dataset"

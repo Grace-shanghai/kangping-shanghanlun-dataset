@@ -1,0 +1,19 @@
+Attribution 4.0 International (CC BY 4.0)
+
+本仓库的数据以 CC BY 4.0 许可发布。
+
+许可全文（官方）：
+https://creativecommons.org/licenses/by/4.0/legalcode
+
+中文摘要（非正式，仅供理解）：
+https://creativecommons.org/licenses/by/4.0/deed.zh
+
+你可以：共享（复制、发行）、演绎（修改、转换、再创作），包括商业目的。
+你必须：署名（注明来源与本许可）、保留版权声明、标出修改。
+你不得：增加法律条款或技术措施限制他人行使本许可授予的权利。
+
+署名建议格式：
+  居峥. 康平本《伤寒论》版面复原数据集 v1.1[DS]. ScienceDB, 2026.
+  DOI: 10.57760/sciencedb.0180v ｜ CC BY 4.0
+
+注意：许可全文以官方链接为准；本文件仅为指引，不构成许可文本本身。
